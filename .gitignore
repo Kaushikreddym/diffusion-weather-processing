@@ -134,7 +134,14 @@ Thumbs.db
 *.bak
 *~
 
+# Large output files
 *.npy
 *.png
 *.csv
 *.nc
+
+# BCSD temporary directories and files
+bcsd/tmp_bcsd_*/
+bcsd/bcsd_result_*.nc
+**/tmp_bcsd_*/**
+*.npy_stack/
